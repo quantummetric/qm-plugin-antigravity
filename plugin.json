@@ -2,7 +2,7 @@
   "name": "quantum-metric",
   "displayName": "Quantum Metric",
   "description": "Analyze funnels, errors, friction and session replays in Quantum Metric to find and fix digital experience issues across web and mobile apps",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "logo": "logo.png",
   "author": {
     "name": "Quantum Metric",
@@ -21,8 +21,8 @@
     "observability"
   ],
   "suggestedPrompts": [
-    "Where are customers dropping out of checkout this week?",
-    "What are the top errors affecting conversion right now?",
-    "Review this session and tell me what went wrong."
+    "Using Quantum Metric, where are customers dropping out of checkout this week?",
+    "Ask Felix AI what the top errors affecting conversion are right now.",
+    "Review this Quantum Metric (Felix) session and tell me what went wrong."
   ]
 }

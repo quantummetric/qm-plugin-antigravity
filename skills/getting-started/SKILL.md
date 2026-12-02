@@ -1,6 +1,6 @@
 ---
 name: getting-started
-description: Orient to a Quantum Metric connection before answering questions about Quantum Metric data. Use at the start of any Quantum Metric session, when a query returns no data or an error, or when a tool reports an authorization problem.
+description: Orient to a Quantum Metric connection (also called Felix or Felix AI) before answering questions about Quantum Metric data. Use at the start of any Quantum Metric or Felix session, when a query returns no data or an error, or when a tool reports an authorization problem. Don't use for local coding or unit-test tasks, general knowledge questions, or other analytics tools.
 ---
 
 # Getting started with Quantum Metric

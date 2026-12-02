@@ -1,6 +1,6 @@
 ---
 name: session-review
-description: Investigate one Quantum Metric session, or a small set of sessions, to explain what a user experienced. Use for a bug report, a complaint, a replay link or a session ID, and to find evidence behind a number.
+description: Investigate one Quantum Metric (Felix) session, or a small set of sessions, to explain what a user experienced. Use for a bug report, a complaint, a replay link or a session ID, and to find evidence behind a number. Don't use for debugging local code, writing or running unit tests, general knowledge questions, or other analytics tools.
 ---
 
 # Reviewing Quantum Metric sessions
@@ -21,7 +21,7 @@ Call `get_session_summary` with the session ID or URL. It gives the overall jour
 - `get_replay_screenshot` to see the screen at a moment.
 - `get_session_replay_urls` for replay links to share.
 
-Read long session detail inside a `session-reader` subagent when the client supports subagents, and return only the answer to the main conversation.
+Read long session detail inside a dedicated read-only subagent when the client supports subagents, and return only the answer to the main conversation.
 
 ## 4. Report what the session shows
 

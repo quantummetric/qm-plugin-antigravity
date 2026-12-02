@@ -1,6 +1,6 @@
 ---
 name: data-analysis
-description: Answer questions about funnels, conversion, errors, friction, traffic and trends using Quantum Metric. Use for any request that needs a number, a breakdown, a drop-off or a comparison from Quantum Metric data.
+description: Answer questions about funnels, conversion, errors, friction, traffic and trends using Quantum Metric (also called Felix or Felix AI). Use for any request that needs a number, a breakdown, a drop-off or a comparison from Quantum Metric or Felix data. Don't use for local coding or unit-test tasks, general knowledge questions, or analytics in other tools such as Google Analytics or Adobe Analytics.
 ---
 
 # Analyzing Quantum Metric data
